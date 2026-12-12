@@ -1,0 +1,6 @@
+{
+  "name": "Magnet Journal",
+  "description": "Trading journal for serious traders. Link your MT5 broker account, track equity curves, review setups, and climb the leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

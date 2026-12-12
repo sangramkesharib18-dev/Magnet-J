@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  html.dark,
+  html.dark body {
+    background-color: #090b0e;
+    color: #f4f4f5;
+  }
+}
+
+@media (max-width: 1024px) {
+  html,
+  body,
+  * {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar,
+  *::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+.emerald-radial {
+  background-color: #f8fafc;
+  background-image: radial-gradient(
+    ellipse 60% 50% at 72% 22%,
+    rgba(16, 185, 129, 0.1) 0%,
+    rgba(16, 185, 129, 0.03) 48%,
+    rgba(248, 250, 252, 0) 75%
+  );
+}
+
+.dark .emerald-radial {
+  background-color: #090b0e;
+  background-image: radial-gradient(
+    ellipse 60% 50% at 72% 22%,
+    rgba(16, 185, 129, 0.14) 0%,
+    rgba(16, 185, 129, 0.04) 48%,
+    rgba(9, 11, 14, 0) 75%
+  );
+}
